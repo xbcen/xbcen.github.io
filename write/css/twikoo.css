@@ -21,7 +21,7 @@
 
 .twikoo *,
 .tk-meta-input input,
-.el-input-group__prepend,
+.tk-input-group__prepend,
 .twikoo button,
 .tk-col textarea {
   font-size: 15px;
@@ -65,7 +65,7 @@
 
 /* 加载环样式 */
 #twikoo {
-  .el-loading-spinner {
+  .tk-loading-spinner {
     display: flex;
     justify-content: center;
   }
@@ -77,34 +77,34 @@
 }
 
 /* 按钮样式 */
-.el-button.tk-send.el-button--primary.el-button--small {
+.tk-button.tk-send.tk-button--primary.tk-button--small {
   background: var(--twikoo-light);
   border-color: var(--twikoo-light);
   color: var(--twikoo-primary);
 }
 
-.el-button.tk-send.el-button--primary.el-button--small:disabled {
+.tk-button.tk-send.tk-button--primary.tk-button--small:disabled {
   background: var(--twikoo-light-variant);
   border-color: var(--twikoo-light-variant);
 }
 
-.el-button.tk-send.el-button--primary.el-button--small:hover {
+.tk-button.tk-send.tk-button--primary.tk-button--small:hover {
   background: var(--twikoo-primary);
   border-color: var(--twikoo-primary);
   transition: all 0.3s ease-in-out;
 }
 
-.el-button.tk-send.el-button--primary.el-button--small:hover span {
+.tk-button.tk-send.tk-button--primary.tk-button--small:hover span {
   color: var(--twikoo-light);
 }
 
 /* 输入框高度 */
-.el-input--small .el-input__inner {
+.tk-input--small .tk-input__inner {
   height: 30px;
   line-height: 30px;
 }
 
-.el-textarea__inner {
+.tk-textarea__inner {
   min-height: 120px;
   height: 120px;
 }
@@ -146,7 +146,7 @@
 .tk-expand {
   margin-top: -80px;
   padding-top: 80px !important;
-  position: relative;
+  position: rtkative;
   font-size: 0.85em !important;
 }
 
@@ -167,7 +167,7 @@
   margin-bottom: 16px;
 }
 
-.tk-row.actions button.el-button {
+.tk-row.actions button.tk-button {
   height: 32px;
 }
 
@@ -179,16 +179,16 @@
 
 /* 圆角设置 */
 .tk-meta-input input {
-  border-top-right-radius: var(--cm-radius);
-  border-bottom-right-radius: var(--cm-radius);
+  border-top-right-radius: var(--cm-radius) !important;
+  border-bottom-right-radius: var(--cm-radius) !important;
 }
 
 .tk-meta-input div {
-  border-top-left-radius: var(--cm-radius);
-  border-bottom-left-radius: var(--cm-radius);
+  border-top-left-radius: var(--cm-radius) !important;
+  border-bottom-left-radius: var(--cm-radius) !important;
 }
 
-.tk-input.el-textarea textarea {
+.tk-input.tk-textarea textarea {
   border-radius: var(--cm-radius);
   min-height: 150px !important;
   height: auto;
@@ -221,7 +221,7 @@
 }
 
 /* 按钮圆角 */
-.tk-row.actions button.el-button {
+.tk-row.actions button.tk-button {
   border-radius: var(--cm-radius) !important;
 }
 
@@ -230,7 +230,7 @@
   .tk-main
     .tk-submit
     .tk-row.actions
-    button.el-button.tk-preview.el-button--cm-default.el-button--cm-small {
+    button.tk-button.tk-preview.tk-button--cm-default.tk-button--cm-small {
     display: none;
   }
 }
@@ -248,7 +248,7 @@
 
   .twikoo *,
   .tk-meta-input input,
-  .el-input-group__prepend,
+  .tk-input-group__prepend,
   .twikoo button,
   .tk-col textarea {
     font-size: 10px;
@@ -260,7 +260,7 @@
     font-size: 15px;
   }
 
-  .el-input--small .el-input__inner {
+  .tk-input--small .tk-input__inner {
     height: 20px;
     line-height: 20px;
   }
@@ -280,7 +280,7 @@
     textarea,
     small,
     .tk-comments-count,
-    .el-input-group__prepend,
+    .tk-input-group__prepend,
     .tk-expand {
       color: var(--cm-text-dark);
     }
@@ -304,30 +304,30 @@
     transition: all 0.3s ease-in-out;
   }
 
-  .twikoo .el-input__inner:hover,
-  .twikoo .el-textarea__inner:hover {
+  .twikoo .tk-input__inner:hover,
+  .twikoo .tk-textarea__inner:hover {
     border-color: var(--twikoo-primary);
   }
 
-  .twikoo .el-input__inner:focus,
-  .twikoo .el-textarea__inner:focus {
+  .twikoo .tk-input__inner:focus,
+  .twikoo .tk-textarea__inner:focus {
     border: 2px solid var(--twikoo-primary);
   }
 
   .tk-row.actions button,
-  .el-button.tk-send.el-button--primary.el-button--small {
+  .tk-button.tk-send.tk-button--primary.tk-button--small {
     background: var(--twikoo-dark-bg);
     border-color: var(--twikoo-dark-bg);
     transition: all 0.3s ease-in-out;
   }
 
-  .el-button.tk-send.el-button--primary.el-button--small:hover {
+  .tk-button.tk-send.tk-button--primary.tk-button--small:hover {
     background: var(--twikoo-primary);
     border-color: var(--twikoo-primary);
     transition: all 0.3s ease-in-out;
   }
 
-  .el-button.tk-send.el-button--primary.el-button--small:hover span {
+  .tk-button.tk-send.tk-button--primary.tk-button--small:hover span {
     color: var(--twikoo-light);
   }
 }
